@@ -1,6 +1,7 @@
 <template>
   <div class="container">
     <header-section />
+    <GlobalIndices />
     <div class="page-break"></div>
     <content-section />
     <div class="page-break"></div>
@@ -15,8 +16,10 @@
 <script setup>
 import { ref } from 'vue';
 import HeaderSection from './sections/HeaderSection.vue';
+import GlobalIndices from './sections/GlobalIndices.vue';
 import ContentSection from './sections/ContentSection.vue';
 import FooterSection from './sections/FooterSection.vue';
+
 
 const generatePDF = async () => {
   try {
